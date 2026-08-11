@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حلويات كاندي بايت قضمة الحلوى | جازان</title>
+<meta name="description" content="حلويات كاندي بايت قضمة الحلوى في جازان. شوكولاتة فاخرة، دراجيه ملون، معمول وبقلاوة، مكسرات مختارة، وعلب هدايا وضيافة للأعياد والمناسبات. تقييم 4.6 من 127 مراجعة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf5ec;
+    --bg-2:#f3ead9;
+    --card:#ffffff;
+    --line:#e7dac4;
+    --gold:#a97a2e;
+    --gold-2:#c99a4b;
+    --wine:#7c1f2c;
+    --wine-2:#9c2c3a;
+    --ink:#241a12;
+    --ink-2:#5c4e3d;
+    --ink-3:#8c7b64;
+    --shadow: 0 24px 60px -28px rgba(60,40,15,.28);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;
+    line-height:1.85;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  .en{font-family:'Poppins','Tajawal',sans-serif; direction:ltr; unicode-bidi:isolate;}
+  h1,h2,h3,h4{line-height:1.4; font-weight:800; letter-spacing:normal; color:var(--ink);}
+  section{position:relative;}
+  .wrap{max-width:1220px; margin-inline:auto; padding-inline:24px;}
+  .eyebrow{ display:inline-flex; align-items:center; gap:10px; font-size:13px; font-weight:700; color:var(--wine); }
+  .eyebrow::before{content:""; width:26px; height:1px; background:var(--wine);}
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:15px 30px; border-radius:8px; font-weight:700; font-size:15px; cursor:pointer; border:1px solid transparent; transition:transform .35s ease, box-shadow .35s ease, background .35s ease, color .35s ease;}
+  .btn-wine{ background:var(--wine); color:#fdf3ea; box-shadow:0 16px 30px -14px rgba(124,31,44,.5);}
+  .btn-wine:hover{ transform:translateY(-3px); background:var(--wine-2); box-shadow:0 20px 38px -14px rgba(124,31,44,.6);}
+  .btn-out{ border-color:var(--line); color:var(--ink); background:#fff;}
+  .btn-out:hover{ border-color:var(--gold); color:var(--gold); transform:translateY(-3px);}
+  .btn svg{width:18px; height:18px;}
+
+  #preloader{ position:fixed; inset:0; background:var(--bg); z-index:9999; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:14px; transition:opacity .6s ease;}
+  #preloader .mark{ font-size:14px; letter-spacing:2px; color:var(--wine); font-weight:700;}
+  #preloader .bar{ width:140px; height:2px; background:rgba(36,26,18,.12); border-radius:2px; overflow:hidden;}
+  #preloader .bar span{ display:block; width:40%; height:100%; background:var(--gold); animation:load 1.1s ease-in-out infinite;}
+  @keyframes load{ 0%{transform:translateX(-100%)} 50%{transform:translateX(150%)} 100%{transform:translateX(300%)} }
+
+  #prog{ position:fixed; top:0; inset-inline:0; height:3px; background:linear-gradient(90deg,var(--wine),var(--gold)); transform-origin:right; transform:scaleX(0); z-index:1000;}
+
+  header.top{ padding-block:14px; border-bottom:1px solid var(--line); background:rgba(250,245,236,.9); backdrop-filter:blur(10px); position:sticky; top:0; z-index:900;}
+  header.top .row{ display:flex; align-items:center; justify-content:space-between; gap:20px;}
+  .brand{ display:flex; align-items:center; gap:12px;}
+  .brand .mono{ width:44px; height:44px; border-radius:10px; background:linear-gradient(135deg,var(--gold-2),var(--gold)); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:900; font-size:17px; font-family:'Poppins',sans-serif;}
+  .brand b{ display:block; font-size:18px; font-weight:900;}
+  .brand span{ display:block; font-size:11.5px; color:var(--ink-3);}
+  .navlinks{ display:flex; align-items:center; gap:26px; list-style:none;}
+  .navlinks a{ font-size:14px; font-weight:600; color:var(--ink-2); position:relative; padding-block:4px;}
+  .navlinks a::after{ content:""; position:absolute; inset-inline:0; bottom:0; height:2px; background:var(--gold); transform:scaleX(0); transform-origin:right; transition:transform .35s ease;}
+  .navlinks a:hover{ color:var(--ink);}
+  .navlinks a:hover::after{ transform:scaleX(1);}
+  #burger{ display:none; width:42px; height:42px; border-radius:10px; border:1px solid var(--line); background:#fff; align-items:center; justify-content:center; cursor:pointer; flex-direction:column; gap:4px;}
+  #burger span, #burger::before, #burger::after{ content:""; display:block; width:18px; height:2px; background:var(--ink);}
+  #mobilemenu{ position:fixed; inset:0; z-index:950; background:var(--bg); display:none; flex-direction:column; align-items:center; justify-content:center; gap:26px;}
+  #mobilemenu a{ font-size:21px; font-weight:700; color:var(--ink);}
+  #mobilemenu.open{ display:flex;}
+  #closeMenu{ position:absolute; top:22px; inset-inline-end:22px; width:42px; height:42px; border-radius:50%; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:20px; cursor:pointer; background:#fff;}
+
+  /* ---- split hero ---- */
+  #hero{ padding-block:70px 40px;}
+  #hero .grid{ display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+  #hero .rating-card{ display:inline-flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line); padding:9px 16px; border-radius:100px; margin-bottom:20px; box-shadow:var(--shadow);}
+  #hero .rating-card .stars{ color:var(--gold); font-size:14px; letter-spacing:2px;}
+  #hero h1{ font-size:clamp(32px,4.6vw,54px); margin-block:12px 20px;}
+  #hero h1 em{ font-style:normal; color:var(--wine);}
+  #hero p.lead{ color:var(--ink-2); font-size:17px; max-width:520px; margin-bottom:32px;}
+  #hero .ctas{ display:flex; flex-wrap:wrap; gap:14px; margin-bottom:36px;}
+  #hero .stats{ display:flex; gap:34px; border-top:1px solid var(--line); padding-top:26px;}
+  #hero .stats b{ display:block; font-size:26px; font-family:'Poppins',sans-serif; color:var(--wine);}
+  #hero .stats span{ font-size:13px; color:var(--ink-3);}
+  .collage{ position:relative; display:grid; grid-template-columns:1fr 1fr; gap:16px; height:520px;}
+  .collage .c1{ grid-row:span 2; border-radius:18px; overflow:hidden; box-shadow:var(--shadow); position:relative;}
+  .collage .c2, .collage .c3{ border-radius:18px; overflow:hidden; box-shadow:var(--shadow); position:relative;}
+  .collage img{ width:100%; height:100%; object-fit:cover; transform:scale(1.02);}
+  @media (prefers-reduced-motion:no-preference){ .collage .c1 img{ animation:kb 24s ease-in-out infinite alternate; } }
+  @keyframes kb{ from{transform:scale(1.03);} to{transform:scale(1.14) translate(-2%,-1.5%);} }
+  .collage .badge{ position:absolute; bottom:16px; inset-inline-start:16px; background:rgba(255,255,255,.92); border-radius:12px; padding:10px 14px; font-size:12.5px; font-weight:700; color:var(--ink); box-shadow:var(--shadow);}
+
+  /* ---- ticker stats strip ---- */
+  .stripbar{ background:var(--wine); color:#fbe9dd; padding-block:14px;}
+  .stripbar .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; font-size:13.5px; font-weight:600;}
+  .stripbar b{ font-family:'Poppins',sans-serif; color:#f3cf94;}
+
+  .shead{ max-width:640px; margin-bottom:46px;}
+  .shead h2{ font-size:clamp(26px,3.6vw,38px); margin-top:12px;}
+  .shead p{ color:var(--ink-2); margin-top:12px; font-size:15.5px;}
+  .shead.center{ margin-inline:auto; text-align:center;}
+  .shead.center .eyebrow::before{ display:none;}
+
+  /* ---- about editorial ---- */
+  #about{ padding-block:100px;}
+  #about .grid{ display:grid; grid-template-columns:.9fr 1.1fr; gap:60px; align-items:center;}
+  #about .quote{ background:var(--card); border:1px solid var(--line); border-radius:18px; padding:34px; box-shadow:var(--shadow); position:relative;}
+  #about .quote .mark{ font-size:60px; font-family:Georgia,serif; color:var(--gold); line-height:1; margin-bottom:8px; display:block;}
+  #about .quote p{ font-size:18px; color:var(--ink); font-weight:500;}
+  #about .quote footer{ margin-top:18px; font-size:13px; color:var(--ink-3); border:0; background:none; padding:0;}
+  #about .imgs{ display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  #about .imgs img{ border-radius:16px; box-shadow:var(--shadow); aspect-ratio:1; object-fit:cover; width:100%;}
+  #about .imgs .tall{ aspect-ratio:.75;}
+
+  /* ---- category filter tabs ---- */
+  #categories{ padding-block:100px; background:var(--bg-2);}
+  .tabs{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:44px;}
+  .tab{ padding:10px 20px; border-radius:100px; border:1px solid var(--line); background:#fff; font-size:14px; font-weight:700; color:var(--ink-2); cursor:pointer; transition:all .3s ease;}
+  .tab.active, .tab:hover{ background:var(--wine); color:#fff; border-color:var(--wine);}
+  .catgrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .citem{ background:var(--card); border-radius:18px; overflow:hidden; box-shadow:var(--shadow); transition:opacity .4s ease, transform .5s cubic-bezier(.2,.7,.2,1); border:1px solid var(--line);}
+  .citem.hide{ display:none;}
+  .citem .ph{ aspect-ratio:4/3; overflow:hidden; position:relative;}
+  .citem .ph img{ width:100%; height:100%; object-fit:cover; transition:transform .6s ease, filter .4s ease;}
+  .citem:hover .ph img{ transform:scale(1.08) rotate(-1deg);}
+  .citem .body{ padding:18px 20px;}
+  .citem .body h3{ font-size:16.5px;}
+  .citem .body span{ font-size:12.5px; color:var(--gold); font-weight:700;}
+
+  /* ---- gallery masonry ---- */
+  #gallery{ padding-block:100px;}
+  .gwall{ column-count:3; column-gap:18px;}
+  .gwall figure{ break-inside:avoid; margin-bottom:18px; border-radius:16px; overflow:hidden; position:relative; box-shadow:var(--shadow); border:1px solid var(--line);}
+  .gwall figure img{ width:100%; display:block; transition:transform .7s ease;}
+  .gwall figure:hover img{ transform:scale(1.06);}
+  .gwall figure figcaption{ position:absolute; inset-inline:0; bottom:0; padding:14px 16px; font-size:12.5px; font-weight:700; color:#fff; background:linear-gradient(0deg, rgba(20,12,6,.82), transparent); opacity:0; transition:opacity .35s ease;}
+  .gwall figure:hover figcaption{ opacity:1;}
+
+  /* ---- trust pull quote ---- */
+  #trust{ padding-block:90px;}
+  #trust .card{ background:linear-gradient(135deg,#fff,#fbf2e2); border:1px solid var(--line); border-radius:22px; padding:56px; text-align:center; box-shadow:var(--shadow);}
+  #trust .stars{ color:var(--gold); font-size:24px; letter-spacing:4px; margin-bottom:14px;}
+  #trust .num{ font-size:52px; font-weight:900; font-family:'Poppins',sans-serif; color:var(--wine);}
+  #trust p{ color:var(--ink-2); margin-top:10px; font-size:15px;}
+
+  /* ---- contact note layout ---- */
+  #contact{ padding-block:100px 60px;}
+  #contact .grid{ display:grid; grid-template-columns:1fr 1fr; gap:0; border-radius:22px; overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--line);}
+  #contact .info{ background:var(--card); padding:50px;}
+  #contact .info h2{ font-size:28px; margin-bottom:16px;}
+  #contact .info p{ color:var(--ink-2); margin-bottom:28px;}
+  .clist{ display:flex; flex-direction:column; gap:16px;}
+  .cline{ display:flex; align-items:center; gap:14px;}
+  .cline .ic{ width:44px; height:44px; border-radius:12px; background:var(--bg-2); display:flex; align-items:center; justify-content:center; color:var(--wine); flex-shrink:0;}
+  .cline b{ display:block; font-size:14.5px;}
+  .cline span{ color:var(--ink-3); font-size:13.5px;}
+  #contact .mapside{ min-height:420px;}
+  #contact .mapside iframe{ width:100%; height:100%; min-height:420px; border:0; filter:sepia(.12) saturate(1.05);}
+
+  footer.site{ padding-block:40px; border-top:1px solid var(--line); background:var(--bg-2);}
+  footer.site .row{ display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;}
+  footer.site p{ color:var(--ink-3); font-size:13px;}
+  footer.site a.credit{ color:var(--wine); font-weight:700;}
+
+  #fab{ position:fixed; inset-inline-end:20px; bottom:20px; z-index:800; width:58px; height:58px; border-radius:50%; background:#25D366; display:flex; align-items:center; justify-content:center; box-shadow:0 14px 28px -10px rgba(0,0,0,.35);}
+  #fab svg{ width:27px; height:27px; fill:#fff;}
+  #fab .pulse{ position:absolute; inset:0; border-radius:50%; background:#25D366; opacity:.5;}
+  @media (prefers-reduced-motion:no-preference){ #fab .pulse{ animation:pulse 2.2s ease-out infinite;} }
+  @keyframes pulse{ 0%{transform:scale(1); opacity:.5;} 100%{transform:scale(1.9); opacity:0;} }
+
+  .rv{ opacity:0; transform:translateY(32px); transition:opacity .8s ease, transform .8s ease;}
+  .rv.in{ opacity:1; transform:none;}
+  .rv.d1{transition-delay:.08s;} .rv.d2{transition-delay:.16s;} .rv.d3{transition-delay:.24s;} .rv.d4{transition-delay:.32s;} .rv.d5{transition-delay:.4s;}
+  @media (prefers-reduced-motion:reduce){ .rv{opacity:1; transform:none; transition:none;} .collage .c1 img{animation:none;} }
+
+  @media (max-width:980px){
+    .navlinks{ display:none;}
+    #burger{ display:flex;}
+    #hero .grid{ grid-template-columns:1fr;}
+    .collage{ height:380px; order:-1;}
+    #about .grid{ grid-template-columns:1fr;}
+    .catgrid{ grid-template-columns:repeat(2,1fr);}
+    .gwall{ column-count:2;}
+    #contact .grid{ grid-template-columns:1fr;}
+    #contact .mapside{ order:-1;}
+  }
+  @media (max-width:560px){
+    .catgrid{ grid-template-columns:1fr;}
+    .gwall{ column-count:1;}
+    #trust .card{ padding:34px 22px;}
+    #contact .info{ padding:32px 24px;}
+  }
+</style>
+</head>
+<body>
+
+<div id="preloader"><div class="mark en">CANDY BITE</div><div class="bar"><span></span></div></div>
+<div id="prog"></div>
+
+<header class="top" id="mainheader">
+  <div class="wrap row">
+    <a href="#hero" class="brand">
+      <span class="mono en">CB</span>
+      <span><b>كاندي بايت</b><span>قضمة الحلوى · جازان</span></span>
+    </a>
+    <ul class="navlinks">
+      <li><a href="#about">عن المحل</a></li>
+      <li><a href="#categories">الفئات</a></li>
+      <li><a href="#gallery">المعرض</a></li>
+      <li><a href="#trust">التقييمات</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+    <a class="btn btn-wine" href="https://wa.me/966504752465?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9" target="_blank" rel="noopener">واتساب</a>
+    <div id="burger" aria-label="فتح القائمة"></div>
+  </div>
+</header>
+
+<div id="mobilemenu">
+  <div id="closeMenu">×</div>
+  <a href="#about">عن المحل</a>
+  <a href="#categories">الفئات</a>
+  <a href="#gallery">المعرض</a>
+  <a href="#trust">التقييمات</a>
+  <a href="#contact">تواصل</a>
+</div>
+
+<section id="hero">
+  <div class="wrap grid">
+    <div class="rv">
+      <a class="rating-card" href="https://www.google.com/maps/place/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA+%D9%83%D8%A7%D9%86%D8%AF%D9%8A+%D8%A8%D8%A7%D9%8A%D8%AA+%D9%82%D8%B6%D9%85%D8%A9+%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%89%E2%80%AD/data=!4m7!3m6!1s0x1607e3cbee982a27:0xdfa2c317a3695b5b!8m2!3d16.9018947!4d42.556769!16s%2Fg%2F11vwvcfjcv!19sChIJJyqY7svjBxYRW1tpoxfDot8?hl=ar" target="_blank" rel="noopener">
+        <span class="stars">★★★★★</span>
+        <b class="en">4.6</b>
+        <span style="color:var(--ink-3); font-size:13px;">· 127 مراجعة</span>
+      </a>
+      <div class="eyebrow">جازان · حلويات ومكسرات وضيافة</div>
+      <h1>حلا يليق <em>بالضيافة</em>، من كاندي بايت قضمة الحلوى</h1>
+      <p class="lead">شوكولاتة فاخرة، دراجيه ملون، معمول وبقلاوة طازجة، ومكسرات مختارة. علب هدايا وضيافة جاهزة للأعياد والمناسبات، بتغليف أنيق يليق بالمناسبة.</p>
+      <div class="ctas">
+        <a class="btn btn-wine" href="https://wa.me/966504752465?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9" target="_blank" rel="noopener">راسلنا واتساب</a>
+        <a class="btn btn-out" href="tel:+966504752465">اتصل الآن <span class="en" dir="ltr">0504 752 465</span></a>
+      </div>
+      <div class="stats">
+        <div><b class="en">4.6</b><span>تقييم من 5</span></div>
+        <div><b class="en">127</b><span>مراجعة عميل</span></div>
+        <div><b>جازان</b><span>الموقع</span></div>
+      </div>
+    </div>
+    <div class="collage rv d2">
+      <div class="c1"><img src="../assets/storefront-day.webp" alt="واجهة محل كاندي بايت قضمة الحلوى نهاراً"><span class="badge">واجهة المحل، جازان</span></div>
+      <div class="c2"><img src="../assets/platters-chocolate.webp" alt="أطباق شوكولاتة فاخرة"></div>
+      <div class="c3"><img src="../assets/shelf-pastel-boxes.webp" alt="رف علب هدايا بألوان هادئة"></div>
+    </div>
+  </div>
+</section>
+
+<div class="stripbar">
+  <div class="wrap">
+    <span>شوكولاتة فاخرة</span>
+    <span>معمول وبقلاوة طازجة</span>
+    <span>دراجيه ملون</span>
+    <span>مكسرات مختارة</span>
+    <span>علب هدايا وضيافة</span>
+    <span>تقييم <b class="en">4.6</b> من <b class="en">127</b> مراجعة</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap grid">
+    <div class="quote rv">
+      <span class="mark">"</span>
+      <p>محل مرتّب، تشكيلة واسعة من الحلا والمكسرات، وعلب الضيافة جاهزة بأشكال أنيقة تناسب أي مناسبة.</p>
+      <footer>من مراجعات الزوار على خرائط قوقل</footer>
+    </div>
+    <div>
+      <div class="eyebrow rv">عن المحل</div>
+      <h2 class="rv d1">تفاصيل تُحسب لضيافتك</h2>
+      <p class="rv d2" style="color:var(--ink-2); margin-block:16px 24px; font-size:16.5px;">في قلب جازان، يقدّم كاندي بايت قضمة الحلوى تشكيلة واسعة من الشوكولاتة الفاخرة والدراجيه الملون، إلى جانب المعمول والبقلاوة الطازجة والمكسرات المختارة بعناية. علب الهدايا والضيافة جاهزة بتشكيلات متعددة الألوان والأحجام، مناسبة للأعياد والمناسبات والزيارات الرسمية.</p>
+      <div class="imgs">
+        <img class="rv d3" src="../assets/interior-wide.webp" alt="الصالة الداخلية للمحل">
+        <img class="rv d4 tall" src="../assets/counter-trays-nuts.webp" alt="عداد مكسرات مختارة">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="wrap">
+    <div class="shead center">
+      <div class="eyebrow rv" style="justify-content:center;">ماذا تجد عندنا</div>
+      <h2 class="rv d1">فئات مختارة لكل مناسبة</h2>
+      <p class="rv d2">اضغط على أي فئة لتصفح الصور المرتبطة بها</p>
+    </div>
+    <div class="tabs rv d3">
+      <button class="tab active" data-filter="all">الكل</button>
+      <button class="tab" data-filter="chocolate">شوكولاتة</button>
+      <button class="tab" data-filter="maamoul">معمول وبقلاوة</button>
+      <button class="tab" data-filter="dragee">دراجيه</button>
+      <button class="tab" data-filter="nuts">مكسرات</button>
+      <button class="tab" data-filter="gift">علب هدايا</button>
+      <button class="tab" data-filter="hospitality">ضيافة</button>
+    </div>
+    <div class="catgrid" id="catgrid">
+      <div class="citem rv" data-cat="chocolate"><div class="ph"><img src="../assets/platters-chocolate.webp" alt="أطباق شوكولاتة فاخرة"></div><div class="body"><h3>شوكولاتة فاخرة</h3><span>تشكيلات متنوعة</span></div></div>
+      <div class="citem rv d1" data-cat="dragee"><div class="ph"><img src="../assets/trays-dragees-color.webp" alt="صواني دراجيه ملون"></div><div class="body"><h3>دراجيه ملون</h3><span>ألوان زاهية</span></div></div>
+      <div class="citem rv d2" data-cat="maamoul"><div class="ph"><img src="../assets/platters-maamoul.webp" alt="أطباق معمول وبقلاوة"></div><div class="body"><h3>معمول وبقلاوة</h3><span>طازجة يومياً</span></div></div>
+      <div class="citem rv" data-cat="nuts"><div class="ph"><img src="../assets/counter-trays-nuts.webp" alt="عداد مكسرات مختارة"></div><div class="body"><h3>مكسرات مختارة</h3><span>جودة منتقاة</span></div></div>
+      <div class="citem rv d1" data-cat="gift"><div class="ph"><img src="../assets/boxes-arabic-sweets.webp" alt="علب حلويات عربية"></div><div class="body"><h3>علب هدايا</h3><span>تغليف أنيق</span></div></div>
+      <div class="citem rv d2" data-cat="hospitality"><div class="ph"><img src="../assets/hospitality-qurs.webp" alt="قرّص ضيافة للمناسبات"></div><div class="body"><h3>ضيافة المناسبات</h3><span>جاهزة للتقديم</span></div></div>
+      <div class="citem rv" data-cat="dragee"><div class="ph"><img src="../assets/trays-dragees.webp" alt="صواني دراجيه"></div><div class="body"><h3>دراجيه متنوع</h3><span>مذاق مميز</span></div></div>
+      <div class="citem rv d1" data-cat="gift"><div class="ph"><img src="../assets/boxes-brands.webp" alt="علب ماركات متنوعة"></div><div class="body"><h3>ماركات مختارة</h3><span>تشكيلة واسعة</span></div></div>
+      <div class="citem rv d2" data-cat="chocolate"><div class="ph"><img src="../assets/display-brands.webp" alt="عرض ماركات شوكولاتة"></div><div class="body"><h3>عرض الشوكولاتة</h3><span>ترتيب أنيق</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="shead">
+      <div class="eyebrow rv">المعرض</div>
+      <h2 class="rv d1">لمحة من داخل المحل</h2>
+      <p class="rv d2">صور حقيقية من رفوف وعروض كاندي بايت قضمة الحلوى في جازان.</p>
+    </div>
+    <div class="gwall">
+      <figure class="rv"><img src="../assets/storefront-night.webp" alt="واجهة المحل ليلاً"><figcaption>واجهة المحل ليلاً</figcaption></figure>
+      <figure class="rv d1"><img src="../assets/eid-tins-baklava.webp" alt="علب بقلاوة للعيد"><figcaption>تشكيلة الأعياد</figcaption></figure>
+      <figure class="rv d2"><img src="../assets/shelf-kraft-tins.webp" alt="رف علب كرافت"><figcaption>علب كرافت أنيقة</figcaption></figure>
+      <figure class="rv d3"><img src="../assets/boxes-open-assortment.webp" alt="علبة تشكيلة مفتوحة"><figcaption>تشكيلة مفتوحة</figcaption></figure>
+      <figure class="rv d4"><img src="../assets/shelf-tins-gifts.webp" alt="رف علب هدايا"><figcaption>ركن الهدايا</figcaption></figure>
+      <figure class="rv"><img src="../assets/display-boxes-bags.webp" alt="عرض علب وأكياس"><figcaption>علب وأكياس متنوعة</figcaption></figure>
+      <figure class="rv d1"><img src="../assets/shelf-velan-bags.webp" alt="رف أكياس مكسرات"><figcaption>أكياس المكسرات</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="trust">
+  <div class="wrap">
+    <div class="card rv">
+      <div class="stars">★★★★★</div>
+      <div class="num" id="scoreNum">0</div>
+      <p>تقييم من 5 · بناءً على <span class="en">127</span> مراجعة على خرائط قوقل</p>
+      <div style="margin-top:22px;">
+        <a class="btn btn-out" href="https://www.google.com/maps/place/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA+%D9%83%D8%A7%D9%86%D8%AF%D9%8A+%D8%A8%D8%A7%D9%8A%D8%AA+%D9%82%D8%B6%D9%85%D8%A9+%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%89%E2%80%AD/data=!4m7!3m6!1s0x1607e3cbee982a27:0xdfa2c317a3695b5b!8m2!3d16.9018947!4d42.556769!16s%2Fg%2F11vwvcfjcv!19sChIJJyqY7svjBxYRW1tpoxfDot8?hl=ar" target="_blank" rel="noopener">شاهد التقييمات على خرائط قوقل</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="grid rv">
+      <div class="info">
+        <div class="eyebrow">تواصل معنا</div>
+        <h2>جاهزون نجهّز طلبك</h2>
+        <p>للاستفسار عن الأصناف أو علب الضيافة، تواصل معنا عبر واتساب أو اتصل مباشرة.</p>
+        <div class="clist">
+          <a class="cline" href="https://wa.me/966504752465?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.5 7.7 9.3 7.2c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.2L2 22l4.9-1.3c1.5.8 3.2 1.3 5.1 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .8.8-2.9-.2-.3C3.8 15 3.2 13.5 3.2 12c0-4.8 3.9-8.8 8.8-8.8s8.8 3.9 8.8 8.8-3.9 8.8-8.8 8.8z"/></svg></span>
+            <div><b>واتساب</b><span class="en" dir="ltr">+966 50 475 2465</span></div>
+          </a>
+          <a class="cline" href="tel:+966504752465">
+            <span class="ic"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.7 5.1 6.5 6.5l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z"/></svg></span>
+            <div><b>اتصال مباشر</b><span class="en" dir="ltr">0504 752 465</span></div>
+          </a>
+          <a class="cline" href="https://www.google.com/maps/place/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA+%D9%83%D8%A7%D9%86%D8%AF%D9%8A+%D8%A8%D8%A7%D9%8A%D8%AA+%D9%82%D8%B6%D9%85%D8%A9+%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%89%E2%80%AD/data=!4m7!3m6!1s0x1607e3cbee982a27:0xdfa2c317a3695b5b!8m2!3d16.9018947!4d42.556769!16s%2Fg%2F11vwvcfjcv!19sChIJJyqY7svjBxYRW1tpoxfDot8?hl=ar" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg></span>
+            <div><b>الموقع</b><span>جازان، المملكة العربية السعودية</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="mapside">
+        <iframe src="https://www.google.com/maps?q=16.9018947,42.556769&output=embed" loading="lazy" title="موقع محل كاندي بايت قضمة الحلوى على الخريطة"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap row">
+    <div class="brand">
+      <span class="mono en">CB</span>
+      <span><b>كاندي بايت</b><span>قضمة الحلوى · جازان</span></span>
+    </div>
+    <p>© <span id="year"></span> حلويات كاندي بايت قضمة الحلوى. جميع الحقوق محفوظة.</p>
+    <p>صُمّم بواسطة <a class="credit" href="https://wa.me/966505989304" target="_blank" rel="noopener">واقع للتصميم</a></p>
+  </div>
+</footer>
+
+<a id="fab" href="https://wa.me/966504752465?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <span class="pulse"></span>
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.5 7.7 9.3 7.2c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.2L2 22l4.9-1.3c1.5.8 3.2 1.3 5.1 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .8.8-2.9-.2-.3C3.8 15 3.2 13.5 3.2 12c0-4.8 3.9-8.8 8.8-8.8s8.8 3.9 8.8 8.8-3.9 8.8-8.8 8.8z"/></svg>
+</a>
+
+<script>
+try{
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  window.addEventListener('load', function(){
+    var pl = document.getElementById('preloader');
+    if(pl){ pl.style.opacity='0'; setTimeout(function(){ pl.style.display='none'; }, 650); }
+  });
+  setTimeout(function(){
+    var pl = document.getElementById('preloader');
+    if(pl){ pl.style.display='none'; }
+  }, 2500);
+
+  var prog = document.getElementById('prog');
+  window.addEventListener('scroll', function(){
+    var h = document.documentElement;
+    var pct = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    if(prog){ prog.style.transform = 'scaleX(' + Math.min(pct,1) + ')'; }
+  }, { passive:true });
+
+  var burger = document.getElementById('burger');
+  var mm = document.getElementById('mobilemenu');
+  var closeMenu = document.getElementById('closeMenu');
+  if(burger && mm){
+    burger.addEventListener('click', function(){ mm.classList.add('open'); });
+    closeMenu.addEventListener('click', function(){ mm.classList.remove('open'); });
+    mm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mm.classList.remove('open'); }); });
+  }
+
+  var rvEls = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold:.12, rootMargin:'-7% 0px' });
+    rvEls.forEach(function(el){ io.observe(el); });
+  } else {
+    rvEls.forEach(function(el){ el.classList.add('in'); });
+  }
+  setTimeout(function(){ rvEls.forEach(function(el){ el.classList.add('in'); }); }, 2600);
+
+  var scoreEl = document.getElementById('scoreNum');
+  var counted = false;
+  function countUp(){
+    if(counted || !scoreEl) return; counted = true;
+    var target = 4.6, start = null, dur = 1500;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts-start)/dur, 1);
+      var eased = 1 - Math.pow(1-p, 3);
+      scoreEl.textContent = (target*eased).toFixed(1);
+      if(p < 1){ requestAnimationFrame(step); } else { scoreEl.textContent = target.toFixed(1); }
+    }
+    requestAnimationFrame(step);
+    setTimeout(function(){ scoreEl.textContent = target.toFixed(1); }, dur+400);
+  }
+  var trustSec = document.getElementById('trust');
+  if(trustSec && 'IntersectionObserver' in window){
+    var io2 = new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ countUp(); io2.disconnect(); } }); }, { threshold:.3 });
+    io2.observe(trustSec);
+  } else { countUp(); }
+
+  // category filter tabs
+  var tabs = document.querySelectorAll('.tab');
+  var items = document.querySelectorAll('.citem');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      var f = tab.getAttribute('data-filter');
+      items.forEach(function(it){
+        if(f === 'all' || it.getAttribute('data-cat') === f){ it.classList.remove('hide'); }
+        else { it.classList.add('hide'); }
+      });
+    });
+  });
+}catch(err){ console.warn('motion layer error', err); }
+</script>
+</body>
+</html>
