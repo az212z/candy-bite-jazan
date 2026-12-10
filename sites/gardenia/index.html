@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جاردينيا | زهور وأعراس جدة الفاخرة</title>
+<meta name="description" content="جاردينيا — بوتيك الزهور الفاخر في جدة، متخصّص في تنسيق الأعراس والكوش وباقات العروس وتزيين القاعات بلمسة ساحلية راقية.">
+<meta name="theme-color" content="#0e4f52">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BC%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--teal:#0e4f52;--teal-2:#14696d;--aqua:#4fb3b8;--aqua-2:#a5dcdd;--aqua-3:#e3f4f4;--coral:#f4917f;--coral-2:#f8b3a6;--sand:#f7f2ea;--cream:#fdfcf9;--ink:#15393a;--ink-2:#5d7576;--line:#dcebea;--r:4px;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Tajawal',sans-serif;line-height:1.9;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+  img{max-width:100%;display:block;}a{color:inherit;text-decoration:none;}
+  .mc{font-family:'Marcellus',serif;}
+  h1,h2,h3{font-family:'Marcellus',serif;font-weight:400;line-height:1.3;}
+  .wrap{max-width:1180px;margin-inline:auto;padding-inline:26px;}
+  ::selection{background:var(--coral);color:#fff;}
+  .reveal{opacity:0;transform:translateY(32px);transition:.9s cubic-bezier(.2,.7,.2,1);}
+  .reveal.in{opacity:1;transform:none;}
+  .reveal.d1{transition-delay:.12s;}.reveal.d2{transition-delay:.24s;}.reveal.d3{transition-delay:.36s;}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 34px;border-radius:100px;font-weight:700;font-size:14px;letter-spacing:.5px;cursor:pointer;border:1.5px solid transparent;transition:.4s;font-family:'Tajawal',sans-serif;}
+  .btn svg{width:18px;height:18px;}
+  .btn-teal{background:var(--teal);color:#fff;box-shadow:0 14px 30px -14px rgba(14,79,82,.6);}.btn-teal:hover{background:var(--teal-2);transform:translateY(-3px);}
+  .btn-coral{background:var(--coral);color:#fff;}.btn-coral:hover{background:var(--coral-2);transform:translateY(-3px);}
+  .btn-line{border-color:var(--teal);color:var(--teal);}.btn-line:hover{background:var(--teal);color:#fff;}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:4px;color:var(--coral);text-transform:uppercase;font-weight:700;margin-bottom:14px;}
+  /* nav */
+  header{position:fixed;top:0;inset-inline:0;z-index:100;transition:.5s;}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;transition:.5s;}
+  header.scr{background:rgba(253,252,249,.95);backdrop-filter:blur(14px);box-shadow:0 6px 30px -22px rgba(14,79,82,.5);}
+  header.scr .nav{padding:13px 0;}
+  .logo{display:flex;align-items:center;gap:11px;font-family:'Marcellus';font-size:25px;color:var(--teal);}
+  .logo .m{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--aqua),var(--teal));color:#fff;display:grid;place-items:center;font-size:20px;}
+  .logo small{display:block;font-family:'Tajawal';font-size:9.5px;letter-spacing:3px;color:var(--coral);}
+  .navlinks{display:flex;gap:30px;}.navlinks a{font-weight:500;font-size:14.5px;transition:.3s;}.navlinks a:hover{color:var(--coral);}
+  .burger{display:none;background:none;border:0;flex-direction:column;gap:5px;cursor:pointer;}.burger span{width:24px;height:1.6px;background:var(--teal);}
+  /* hero */
+  .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--aqua-3);}
+  .hero-wave{position:absolute;inset:0;z-index:0;background:radial-gradient(700px 500px at 85% 20%,rgba(79,179,184,.35),transparent),radial-gradient(600px 400px at 10% 90%,rgba(244,145,127,.25),transparent);}
+  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding-top:80px;}
+  .hero h1{font-size:clamp(40px,6vw,76px);color:var(--teal);line-height:1.08;margin-bottom:20px;}
+  .hero h1 em{color:var(--coral);font-style:italic;}
+  .hero p{font-size:18px;color:var(--ink-2);max-width:470px;margin-bottom:30px;}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+  .hero-img{position:relative;}
+  .hero-img .arch{aspect-ratio:3/4;border-radius:50% 50% 8px 8px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(14,79,82,.55);}
+  .hero-img .arch img{width:100%;height:100%;object-fit:cover;transition:6s;}
+  .hero:hover .hero-img .arch img{transform:scale(1.1);}
+  .hero-img .fchip{position:absolute;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(14,79,82,.4);display:flex;align-items:center;gap:12px;animation:fl 5s ease-in-out infinite;}
+  .hero-img .c1{bottom:30px;inset-inline-start:-18px;}.hero-img .c2{top:40px;inset-inline-end:-14px;animation-delay:.7s;}
+  .hero-img .fchip .i{width:40px;height:40px;border-radius:12px;background:var(--aqua-3);display:grid;place-items:center;font-size:18px;}
+  .hero-img .fchip b{display:block;font-size:14px;color:var(--teal);font-family:'Marcellus';}.hero-img .fchip span{font-size:11.5px;color:var(--ink-2);}
+  @keyframes fl{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+  /* services */
+  .serv{padding:100px 0;}
+  .head-c{text-align:center;margin-bottom:56px;}
+  .head-c h2{font-size:clamp(30px,4.2vw,50px);color:var(--teal);}.head-c h2 em{color:var(--coral);font-style:italic;}
+  .head-c p{color:var(--ink-2);max-width:560px;margin:10px auto 0;}
+  .serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .sv{text-align:center;padding:40px 28px;border:1px solid var(--line);border-radius:10px;background:#fff;transition:.45s;}
+  .sv:hover{transform:translateY(-8px);box-shadow:0 30px 56px -30px rgba(14,79,82,.35);border-color:var(--aqua);}
+  .sv .i{width:72px;height:72px;border-radius:50%;background:var(--aqua-3);display:grid;place-items:center;font-size:32px;margin:0 auto 16px;transition:.4s;}
+  .sv:hover .i{background:var(--teal);transform:rotate(-6deg);}
+  .sv h3{font-size:22px;color:var(--teal);margin-bottom:8px;}.sv p{font-size:14px;color:var(--ink-2);}
+  /* bridal showcase */
+  .bridal{padding:0 0 100px;}
+  .b-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;}
+  .bi{border-radius:8px;overflow:hidden;position:relative;}
+  .bi.tall{grid-row:span 2;}.bi.wide{grid-column:span 2;}
+  .bi img{width:100%;height:100%;object-fit:cover;transition:1s;}.bi:hover img{transform:scale(1.1);}
+  .bi .lbl{position:absolute;bottom:14px;inset-inline-start:14px;background:rgba(255,255,255,.92);color:var(--teal);font-weight:700;font-size:13px;padding:6px 14px;border-radius:100px;font-family:'Marcellus';}
+  /* packages */
+  .pkg{padding:100px 0;background:var(--teal);color:#fff;}
+  .pkg .head-c h2{color:#fff;}.pkg .head-c .eyebrow{color:var(--aqua-2);}.pkg .head-c p{color:rgba(255,255,255,.7);}
+  .pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .pk{background:rgba(255,255,255,.05);border:1px solid rgba(165,220,221,.25);border-radius:12px;padding:36px 30px;transition:.4s;}
+  .pk.feat{background:rgba(244,145,127,.12);border-color:var(--coral);transform:scale(1.03);}
+  .pk:hover{transform:translateY(-6px);border-color:var(--aqua);}
+  .pk .pname{font-family:'Marcellus';font-size:22px;color:#fff;margin-bottom:6px;}
+  .pk .price{font-size:15px;color:var(--aqua-2);margin-bottom:18px;}
+  .pk ul{list-style:none;}.pk ul li{display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,.82);margin-bottom:11px;}
+  .pk ul li i{color:var(--coral-2);font-style:normal;}
+  .pk .btn{width:100%;margin-top:20px;}
+  /* cta */
+  .cta{padding:100px 0;text-align:center;}
+  .cta .mc{font-size:48px;color:var(--aqua);line-height:0;}
+  .cta h2{font-size:clamp(28px,4vw,46px);color:var(--teal);max-width:760px;margin:30px auto 20px;}
+  .cta h2 em{color:var(--coral);font-style:italic;}
+  /* footer */
+  footer{background:#0a3a3c;color:rgba(255,255,255,.65);padding:54px 0 24px;}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:34px;margin-bottom:34px;}
+  .foot .logo{color:#fff;margin-bottom:12px;}
+  .foot p{font-size:14px;max-width:280px;margin-bottom:14px;}
+  .foot h4{color:var(--aqua-2);font-size:16px;margin-bottom:14px;font-family:'Marcellus';}
+  .foot ul{list-style:none;}.foot ul li{margin-bottom:9px;}.foot ul a{font-size:14px;transition:.3s;}.foot ul a:hover{color:var(--coral-2);}
+  .socials{display:flex;gap:10px;}.socials a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#fff;transition:.3s;}.socials a:hover{background:var(--coral);}
+  .fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;text-align:center;font-size:13px;}
+  #toast{position:fixed;inset-block-end:24px;inset-inline-start:50%;transform:translateX(50%) translateY(20px);background:var(--teal);color:#fff;padding:12px 24px;border-radius:100px;z-index:120;opacity:0;transition:.4s;font-weight:700;font-size:14px;pointer-events:none;}
+  #toast.show{opacity:1;transform:translateX(50%);}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.serv-grid,.pk-grid{grid-template-columns:1fr;}.b-grid{grid-template-columns:repeat(2,1fr);}.foot-grid{grid-template-columns:1fr 1fr;}.navlinks{display:none;}.burger{display:flex;}.pk.feat{transform:none;}}
+  @media(max-width:560px){.b-grid{grid-template-columns:1fr;}.bi.tall,.bi.wide{grid-row:auto;grid-column:auto;}.foot-grid{grid-template-columns:1fr;}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}.reveal{opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+<header id="header">
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="m">🌼</span><span>جاردينيا<small>GARDENIA · JEDDAH</small></span></a>
+    <nav class="navlinks"><a href="#services">خدماتنا</a><a href="#bridal">الأعراس</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a></nav>
+    <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-wave"></div>
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">بوتيك الزهور والأعراس · جدة</span>
+      <h1>نُزيّن يومكِ <em>الأجمل</em></h1>
+      <p>في جاردينيا نصمّم أعراسكم ومناسباتكم بلمسةٍ ساحلية راقية — كوش، باقات عروس، وتزيين قاعات يحبس الأنفاس.</p>
+      <div class="hero-actions">
+        <a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener" class="btn btn-teal">احجز استشارة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></a>
+        <a href="#packages" class="btn btn-line">باقات الأعراس</a>
+      </div>
+    </div>
+    <div class="hero-img reveal d2">
+      <div class="arch"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=700&q=80" alt="تنسيق عرس"></div>
+      <div class="fchip c1"><div class="i">💍</div><div><b>تنسيق أعراس</b><span>كوش وقاعات</span></div></div>
+      <div class="fchip c2"><div class="i">🌊</div><div><b>لمسة جدة</b><span>ذوق ساحلي</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="serv" id="services">
+  <div class="wrap">
+    <div class="head-c reveal"><span class="eyebrow">خدماتنا</span><h2>لكل مناسبةٍ <em>لمستنا</em></h2><p>من باقة العروس إلى تزيين القاعة بالكامل، نهتمّ بأدقّ التفاصيل.</p></div>
+    <div class="serv-grid">
+      <div class="sv reveal"><div class="i">💐</div><h3>باقة العروس</h3><p>تصميم فريد يكمّل إطلالتك في يومك المميز.</p></div>
+      <div class="sv reveal d1"><div class="i">✨</div><h3>تنسيق الكوش</h3><p>كوش فاخرة بتصاميم عصرية وكلاسيكية.</p></div>
+      <div class="sv reveal d2"><div class="i">🏛️</div><h3>تزيين القاعات</h3><p>تجهيز زهري متكامل للطاولات والمداخل.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bridal" id="bridal">
+  <div class="wrap">
+    <div class="head-c reveal"><span class="eyebrow">معرض الأعراس</span><h2>لحظاتٌ <em>خالدة</em></h2></div>
+    <div class="b-grid">
+      <div class="bi tall reveal"><img src="https://images.unsplash.com/photo-1465146633011-14f8e0781093?auto=format&fit=crop&w=500&q=80" alt=""><span class="lbl">كوشة</span></div>
+      <div class="bi wide reveal d1"><img src="https://images.unsplash.com/photo-1533616688419-b7a585564566?auto=format&fit=crop&w=700&q=80" alt=""><span class="lbl">تزيين قاعة</span></div>
+      <div class="bi reveal d2"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=400&q=80" alt=""><span class="lbl">باقة عروس</span></div>
+      <div class="bi reveal d1"><img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=400&q=80" alt=""><span class="lbl">تفاصيل</span></div>
+      <div class="bi wide reveal d2"><img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=700&q=80" alt=""><span class="lbl">مداخل</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pkg" id="packages">
+  <div class="wrap">
+    <div class="head-c reveal"><span class="eyebrow">باقات الأعراس</span><h2>اختاري <em>ما يناسبك</em></h2><p>باقات مرنة تناسب كل الأذواق والميزانيات.</p></div>
+    <div class="pk-grid">
+      <div class="pk reveal"><div class="pname">الباقة الأساسية</div><div class="price">تبدأ حسب الطلب</div><ul><li><i>✓</i> باقة عروس</li><li><i>✓</i> تنسيق طاولة الكيك</li><li><i>✓</i> ورد المدخل</li></ul><a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener" class="btn btn-line">استفسري</a></div>
+      <div class="pk feat reveal d1"><div class="pname">الباقة الفاخرة ⭐</div><div class="price">الأكثر طلبًا</div><ul><li><i>✓</i> كوشة كاملة</li><li><i>✓</i> باقة عروس + وصيفات</li><li><i>✓</i> تنسيق الطاولات</li><li><i>✓</i> ممر ومدخل</li></ul><a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener" class="btn btn-coral">احجزي الآن</a></div>
+      <div class="pk reveal d2"><div class="pname">الباقة الملكية</div><div class="price">تجربة متكاملة</div><ul><li><i>✓</i> تصميم مخصّص بالكامل</li><li><i>✓</i> كوشة فخمة</li><li><i>✓</i> تزيين القاعة كاملة</li><li><i>✓</i> إشراف يوم الحفل</li></ul><a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener" class="btn btn-line">استفسري</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap reveal">
+    <div class="mc">&rdquo;</div>
+    <h2>دعينا نحوّل يومكِ إلى <em>حلمٍ من الزهور</em></h2>
+    <a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener" class="btn btn-teal">احجزي استشارتك المجانية</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot"><a href="#" class="logo"><span class="m">🌼</span><span style="color:#fff">جاردينيا<small>GARDENIA · JEDDAH</small></span></a><p>بوتيك الزهور والأعراس الفاخر في جدة، نصمّم مناسباتكم بلمسة ساحلية راقية.</p>
+      <div class="socials"><a href="#">📷</a><a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener">📍</a></div></div>
+      <div class="foot"><h4>خدماتنا</h4><ul><li><a href="#services">باقة العروس</a></li><li><a href="#services">الكوش</a></li><li><a href="#services">تزيين القاعات</a></li></ul></div>
+      <div class="foot"><h4>تواصل معنا</h4><ul><li><a href="https://www.google.com/maps/search/Gardenia+flowers+Jeddah" target="_blank" rel="noopener">📍 جدة</a></li><li><a href="#packages">💍 باقات الأعراس</a></li></ul></div>
+    </div>
+    <div class="fbot">© 2026 جاردينيا · موقع تعريفي · العلامة تعود لأصحابها</div>
+  </div>
+</footer>
+<div id="toast"></div>
+<script>
+(function(){"use strict";
+var h=document.getElementById('header');window.addEventListener('scroll',function(){h.classList.toggle('scr',window.scrollY>60);},{passive:true});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){i.style.background='linear-gradient(135deg,#a5dcdd,#f4917f)';i.style.minHeight='180px';});});
+})();
+</script>
+</body>
+</html>
