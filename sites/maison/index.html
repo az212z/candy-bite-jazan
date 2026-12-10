@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ميزون دي فلور | الورد الفاخر الذي يدوم</title>
+<meta name="description" content="ميزون دي فلور — بيت الزهور الفرنسي الفاخر. ورد طبيعي يدوم حتى سنة، صناديق مخملية، وتنسيقات كوتور للمناسبات الاستثنائية.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Amiri:ital@0;1&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B9%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--black:#0a0a0a;--black-2:#161311;--ink:#1a1512;--blush:#e8c4c0;--blush-2:#d9a3a0;--rose:#b47b78;--gold:#c9a86a;--gold-2:#e4cf9e;--cream:#f7f1ec;--cream-2:#efe6dd;--muted:#8a7d74;--line:#e6dcd2;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Tajawal',sans-serif;line-height:1.95;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+  img{max-width:100%;display:block;}a{color:inherit;text-decoration:none;}
+  .pf{font-family:'Playfair Display',serif;direction:ltr;unicode-bidi:isolate;}
+  .ar-serif{font-family:'Amiri',serif;}
+  h1,h2,h3{font-family:'Amiri',serif;font-weight:400;line-height:1.3;}
+  .wrap{max-width:1180px;margin-inline:auto;padding-inline:30px;}
+  ::selection{background:var(--gold);color:#fff;}
+  .reveal{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1);}
+  .reveal.in{opacity:1;transform:none;}
+  .reveal.d1{transition-delay:.12s;}.reveal.d2{transition-delay:.24s;}.reveal.d3{transition-delay:.36s;}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 36px;font-weight:700;font-size:13px;letter-spacing:1.5px;cursor:pointer;border:1px solid var(--black);transition:.4s;font-family:'Tajawal',sans-serif;text-transform:uppercase;}
+  .btn-dark{background:var(--black);color:var(--cream);}.btn-dark:hover{background:transparent;color:var(--black);}
+  .btn-gold{background:transparent;color:var(--black);border-color:var(--gold);}.btn-gold:hover{background:var(--gold);color:#fff;border-color:var(--gold);}
+  .btn-light{border-color:rgba(247,241,236,.5);color:var(--cream);background:transparent;}.btn-light:hover{background:var(--cream);color:var(--black);}
+  .eyebrow{font-size:12px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:18px;font-weight:700;}
+  /* nav */
+  header{position:fixed;top:0;inset-inline:0;z-index:100;transition:.5s;}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0;transition:.5s;}
+  header.scr{background:rgba(247,241,236,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+  header.scr .nav{padding:14px 0;}
+  .logo{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:1px;color:var(--black);font-weight:600;}
+  .logo small{display:block;font-family:'Tajawal',sans-serif;font-size:9px;letter-spacing:5px;color:var(--gold);text-align:center;}
+  .navlinks{display:flex;gap:36px;}
+  .navlinks a{font-size:13px;letter-spacing:1px;font-weight:500;position:relative;transition:.3s;}
+  .navlinks a::after{content:"";position:absolute;bottom:-4px;right:0;width:0;height:1px;background:var(--gold);transition:.35s;}
+  .navlinks a:hover::after{width:100%;}
+  .burger{display:none;background:none;border:0;flex-direction:column;gap:5px;cursor:pointer;}.burger span{width:24px;height:1.5px;background:var(--black);}
+  /* hero */
+  .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--black);}
+  .hero-bg{position:absolute;inset:0;z-index:0;}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.55;}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92),rgba(10,10,10,.4));}
+  .hero-inner{position:relative;z-index:2;color:var(--cream);max-width:680px;padding:120px 0;}
+  .hero h1{font-size:clamp(42px,7vw,86px);color:var(--cream);line-height:1.08;margin-bottom:24px;}
+  .hero h1 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-2);}
+  .hero p{font-size:19px;color:rgba(247,241,236,.78);max-width:480px;margin-bottom:34px;font-weight:300;}
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
+  .scroll-h{position:absolute;bottom:34px;inset-inline-start:30px;z-index:2;color:rgba(247,241,236,.6);font-size:11px;letter-spacing:3px;writing-mode:vertical-rl;}
+  /* signature */
+  .sig{padding:110px 0;}
+  .sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;}
+  .sig-media{position:relative;}
+  .sig-media .im{aspect-ratio:4/5;overflow:hidden;}
+  .sig-media .im img{width:100%;height:100%;object-fit:cover;transition:1.2s;}
+  .sig-media:hover .im img{transform:scale(1.06);}
+  .sig-media .cap{position:absolute;bottom:-30px;inset-inline-start:-30px;background:var(--black);color:var(--gold-2);padding:26px 30px;max-width:230px;}
+  .sig-media .cap .pf{font-size:40px;line-height:1;}
+  .sig-media .cap span{font-size:13px;color:rgba(247,241,236,.7);letter-spacing:1px;}
+  .sig h2{font-size:clamp(30px,4.4vw,52px);color:var(--black);margin-bottom:22px;}
+  .sig h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--rose);}
+  .sig p{color:var(--muted);font-size:17px;margin-bottom:18px;font-weight:300;}
+  .sig .line{width:60px;height:1px;background:var(--gold);margin:28px 0;}
+  /* collection */
+  .coll{padding:0 0 110px;}
+  .coll-head{text-align:center;margin-bottom:60px;}
+  .coll-head h2{font-size:clamp(30px,4.4vw,52px);color:var(--black);}
+  .coll-head h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--rose);}
+  .coll-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;}
+  .citem{position:relative;overflow:hidden;aspect-ratio:3/4;cursor:pointer;}
+  .citem img{width:100%;height:100%;object-fit:cover;transition:1.2s cubic-bezier(.2,.8,.2,1);}
+  .citem:hover img{transform:scale(1.08);}
+  .citem::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,10,.78),transparent 55%);transition:.5s;}
+  .citem .info{position:absolute;bottom:0;inset-inline:0;padding:30px;color:var(--cream);z-index:2;transform:translateY(12px);transition:.5s;}
+  .citem:hover .info{transform:none;}
+  .citem .info h3{font-size:24px;color:var(--cream);margin-bottom:4px;}
+  .citem .info span{font-size:12px;letter-spacing:2px;color:var(--gold-2);text-transform:uppercase;}
+  .citem .info p{font-size:13px;color:rgba(247,241,236,.7);opacity:0;max-height:0;transition:.5s;}
+  .citem:hover .info p{opacity:1;max-height:60px;margin-top:8px;}
+  /* services */
+  .serv{padding:110px 0;background:var(--black);color:var(--cream);}
+  .serv-head{text-align:center;margin-bottom:64px;}
+  .serv-head .eyebrow{color:var(--gold);}
+  .serv-head h2{font-size:clamp(30px,4.4vw,52px);color:var(--cream);}
+  .serv-head h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-2);}
+  .serv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(201,168,106,.2);}
+  .sv{background:var(--black);padding:44px 28px;text-align:center;transition:.5s;}
+  .sv:hover{background:var(--black-2);}
+  .sv .n{font-family:'Playfair Display',serif;font-size:30px;color:var(--gold);margin-bottom:14px;}
+  .sv h3{font-size:22px;color:var(--cream);margin-bottom:10px;}
+  .sv p{font-size:13.5px;color:rgba(247,241,236,.6);font-weight:300;}
+  /* quote */
+  .quote{padding:100px 0;text-align:center;}
+  .quote .pf{font-size:60px;color:var(--blush);line-height:0;}
+  .quote p{font-family:'Amiri',serif;font-size:clamp(24px,3.4vw,38px);color:var(--black);max-width:820px;margin:30px auto 0;line-height:1.6;font-style:italic;}
+  /* contact */
+  .contact{padding:0 0 110px;}
+  .c-box{background:linear-gradient(120deg,var(--black),var(--black-2));color:var(--cream);padding:70px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+  .c-box .eyebrow{color:var(--gold);}
+  .c-box h2{font-size:clamp(28px,3.8vw,44px);color:var(--cream);margin-bottom:16px;}
+  .c-box h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-2);}
+  .c-box p{color:rgba(247,241,236,.72);margin-bottom:28px;font-weight:300;}
+  .c-info{display:grid;gap:18px;}
+  .ci{display:flex;align-items:center;gap:16px;}
+  .ci .ic{width:46px;height:46px;border:1px solid rgba(201,168,106,.4);display:grid;place-items:center;color:var(--gold-2);font-size:18px;}
+  .ci b{display:block;font-family:'Amiri',serif;font-size:17px;color:var(--cream);}.ci span{font-size:13px;color:rgba(247,241,236,.6);}
+  footer{background:var(--black-2);color:rgba(247,241,236,.6);padding:40px 0;text-align:center;font-size:13px;border-top:1px solid rgba(201,168,106,.2);}
+  footer .logo{font-family:'Playfair Display',serif;font-size:24px;color:var(--cream);margin-bottom:10px;}
+  footer .socials{display:flex;gap:14px;justify-content:center;margin:16px 0;}
+  footer .socials a{width:40px;height:40px;border:1px solid rgba(201,168,106,.3);display:grid;place-items:center;color:var(--gold-2);transition:.3s;}
+  footer .socials a:hover{background:var(--gold);color:var(--black);}
+  #toast{position:fixed;inset-block-end:30px;inset-inline-start:50%;transform:translateX(50%) translateY(20px);background:var(--black);color:var(--gold-2);padding:13px 26px;z-index:120;opacity:0;transition:.4s;font-size:13px;letter-spacing:1px;pointer-events:none;border:1px solid var(--gold);}
+  #toast.show{opacity:1;transform:translateX(50%);}
+  @media(max-width:900px){.sig-grid,.c-box{grid-template-columns:1fr;}.coll-grid,.serv-grid{grid-template-columns:repeat(2,1fr);}.navlinks{display:none;}.burger{display:flex;}.sig-media .cap{position:static;margin-top:16px;max-width:none;}}
+  @media(max-width:560px){.coll-grid,.serv-grid{grid-template-columns:1fr;}.c-box{padding:36px 24px;}.wrap{padding-inline:20px;}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}.reveal{opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+<header id="header">
+  <div class="wrap nav">
+    <a href="#" class="logo">Maison des Fleurs<small>EST. PARIS</small></a>
+    <nav class="navlinks"><a href="#signature">التوقيع</a><a href="#collection">المجموعة</a><a href="#services">الخدمات</a><a href="#contact">تواصل</a></nav>
+    <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=1400&q=80" alt=""></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="eyebrow reveal">بيت الزهور الفرنسي الفاخر</div>
+      <h1 class="reveal d1">الفخامة التي <em>تدوم</em></h1>
+      <p class="reveal d2">ورودٌ طبيعية محفوظة بعناية فائقة تبقى نضرةً حتى عام كامل، في صناديق مخملية صُمّمت لتكون تحفةً خالدة.</p>
+      <div class="hero-actions reveal d3">
+        <a href="https://maisondesfleurs.com" target="_blank" rel="noopener" class="btn btn-light">اكتشف المجموعة</a>
+        <a href="#contact" class="btn btn-gold" style="color:var(--cream)">تواصل معنا</a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-h pf">SCROLL</div>
+</section>
+
+<section class="sig" id="signature">
+  <div class="wrap sig-grid">
+    <div class="sig-media reveal"><div class="im"><img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80" alt=""></div><div class="cap"><div class="pf">1yr</div><span>نضارةٌ تدوم سنة كاملة</span></div></div>
+    <div class="reveal d1">
+      <div class="eyebrow">توقيع ميزون</div>
+      <h2>الوردة التي لا <em>تذبل</em></h2>
+      <p>كل وردة في ميزون دي فلور تمرّ بعملية حفظ دقيقة تحافظ على ملمسها ولونها وجمالها الطبيعي لأشهر طويلة، لتبقى ذكرى حاضرة لا تزول.</p>
+      <div class="line"></div>
+      <p>نقدّم تجربة اقتناء راقية تليق بكبار الأذواق: صناديق مخملية، لمسات ذهبية، وتفاصيل صُنعت بحرفية فرنسية أصيلة.</p>
+      <a href="https://maisondesfleurs.com" target="_blank" rel="noopener" class="btn btn-gold" style="margin-top:16px">تصفّح الورد الدائم</a>
+    </div>
+  </div>
+</section>
+
+<section class="coll" id="collection">
+  <div class="wrap">
+    <div class="coll-head reveal"><div class="eyebrow" style="color:var(--gold)">المجموعة</div><h2>قطعٌ <em>استثنائية</em></h2></div>
+    <div class="coll-grid">
+      <div class="citem reveal"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=600&q=80" alt=""><div class="info"><span>Signature Box</span><h3>الصندوق المخملي</h3><p>ورد محفوظ في صندوق مخملي فاخر</p></div></div>
+      <div class="citem reveal d1"><img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=600&q=80" alt=""><div class="info"><span>Grand</span><h3>المجموعة الكبرى</h3><p>تنسيقات ضخمة للمناسبات الكبرى</p></div></div>
+      <div class="citem reveal d2"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=600&q=80" alt=""><div class="info"><span>Rosé</span><h3>لمسة وردية</h3><p>درجات الوردي الباريسي الناعم</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="serv" id="services">
+  <div class="wrap">
+    <div class="serv-head reveal"><div class="eyebrow">خدماتنا</div><h2>تجربةٌ <em>حصرية</em></h2></div>
+    <div class="serv-grid">
+      <div class="sv reveal"><div class="n">01</div><h3>الورد الدائم</h3><p>ورود طبيعية محفوظة تدوم حتى سنة</p></div>
+      <div class="sv reveal d1"><div class="n">02</div><h3>تنسيق الفعاليات</h3><p>تصميم زهري فاخر للمناسبات الراقية</p></div>
+      <div class="sv reveal d2"><div class="n">03</div><h3>هدايا كبار الشخصيات</h3><p>قطع حصرية للإهداءات الرفيعة</p></div>
+      <div class="sv reveal d3"><div class="n">04</div><h3>توصيل VIP</h3><p>تسليم خاص بعناية استثنائية</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap reveal"><div class="pf">&rdquo;</div><p>الجمالُ الحقيقي هو ما يبقى… ورودٌ تحكي قصةً لا تنتهي بذبول.</p></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="c-box reveal">
+      <div><div class="eyebrow">تواصل معنا</div><h2>لتجربةٍ <em>تليق بك</em></h2><p>فريقنا جاهز لمساعدتك في اختيار القطعة المثالية أو تنسيق مناسبتك القادمة بأرقى تفاصيل الفخامة.</p>
+      <a href="https://maisondesfleurs.com" target="_blank" rel="noopener" class="btn btn-light">زيارة المتجر الرسمي</a></div>
+      <div class="c-info">
+        <div class="ci"><div class="ic">📍</div><div><b>الرياض</b><span>المملكة العربية السعودية</span></div></div>
+        <div class="ci"><div class="ic">🌐</div><div><b>الموقع الرسمي</b><span>maisondesfleurs.com</span></div></div>
+        <div class="ci"><div class="ic">📷</div><div><b>إنستقرام</b><span>@maisondesfleurs</span></div></div>
+        <div class="ci"><div class="ic">🕐</div><div><b>أوقات العمل</b><span>يوميًا · 10ص – 11م</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Maison des Fleurs</div>
+    <div class="socials"><a href="https://maisondesfleurs.com" target="_blank" rel="noopener">🌐</a><a href="https://www.instagram.com/maisondesfleurs" target="_blank" rel="noopener">📷</a></div>
+    <div>© 2026 Maison des Fleurs · موقع تعريفي · العلامة التجارية تعود لأصحابها</div>
+  </div>
+</footer>
+<div id="toast"></div>
+<script>
+(function(){"use strict";
+var h=document.getElementById('header');window.addEventListener('scroll',function(){h.classList.toggle('scr',window.scrollY>60);},{passive:true});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){i.style.background='linear-gradient(135deg,#161311,#c9a86a)';i.style.minHeight='200px';});});
+})();
+</script>
+</body>
+</html>
